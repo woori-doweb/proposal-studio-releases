@@ -1,0 +1,32 @@
+name: 사용 질문
+description: 쓰는 방법을 모르겠거나, 이렇게 하는 게 맞는지 확인하고 싶을 때
+title: "[질문] "
+labels: ["질문"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **공개 저장소입니다.** 화면을 붙이실 때 발주처·금액·인력 정보가 보이지 않게 가려 주세요.
+
+        [사용 설명서](https://studio.orchestration.kr/manual)에 화면과 함께 정리되어 있습니다.
+        찾으시는 내용이 없거나 설명이 부족하면 여기에 남겨 주세요 — 설명서를 고치는 근거가 됩니다.
+
+  - type: textarea
+    id: question
+    attributes:
+      label: 무엇이 궁금하신가요
+      placeholder: "예: 같은 내용으로 표지만 다른 안을 여러 개 만들고 싶은데 어떻게 하나요?"
+    validations:
+      required: true
+
+  - type: textarea
+    id: tried
+    attributes:
+      label: 지금까지 해 보신 것
+      description: 어디까지 해 보셨는지 알려 주시면 다음 단계를 정확히 안내할 수 있습니다.
+
+  - type: input
+    id: version
+    attributes:
+      label: 앱 버전
+      placeholder: "0.1.0"
